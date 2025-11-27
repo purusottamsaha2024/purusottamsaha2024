@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Purusottam Saha</h1>
-<h3 align="center">A passionate Full-Stack Developer & AI/ML Enthusiast</h3>
+<h3 align="center">A passionate Full-Stack Developer & AI/ML/Deep Learning/ Computer Vision Enthusiast</h3>
 
 - Yoga Virtual Teacher](https://github.com/yourusername/yoga_virtual_teacher)** - A real-time AI-powered yoga pose [Yoga Virtual Teacher](https://github.com/yourusername/yoga_virtual_teacher)
 
